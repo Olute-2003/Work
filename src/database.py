@@ -1,3 +1,4 @@
+import os
 import pymysql
 
 
@@ -6,11 +7,11 @@ import pymysql
 # ============================================================
 
 DB_CONFIG = {
-    "host": "127.0.0.1",
-    "user": "root",
-    "password": "Rahman-2003",
-    "database": "payroll_audit",
-    "port": 3306,
+    "host": os.getenv("MYSQL_HOST", "127.0.0.1"),
+    "user": os.getenv("MYSQL_USER", "root"),
+    "password": os.getenv("MYSQL_PASSWORD", "Rahman-2003"),
+    "database": os.getenv("MYSQL_DATABASE", "payroll_audit"),
+    "port": int(os.getenv("MYSQL_PORT", "3306")),
     "charset": "utf8mb4"
 }
 

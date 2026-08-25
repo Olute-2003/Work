@@ -115,17 +115,35 @@ def import_nominal_roll(connection, dataframe):
             bank_name,
             account_number,
             appointment_date,
-            employment_status
+            employment_status,
+            study_leave_status,
+            study_leave_start,
+            study_leave_end,
+            study_leave_approved
         )
         VALUES (
-            %s, %s, %s, %s, %s, %s, %s,
-            %s, %s, %s, %s, %s, %s
+            %s, %s, %s, %s, %s, %s, %s, %s, %s,
+            %s, %s, %s, %s, %s, %s, %s, %s
         )
     """
 
     records = []
 
     for _, row in dataframe.iterrows():
+
+        study_start = row.get("study_leave_start")
+        if pd.isna(study_start):
+            study_start = None
+
+        study_end = row.get("study_leave_end")
+        if pd.isna(study_end):
+            study_end = None
+
+        study_approved = row.get("study_leave_approved")
+        if pd.isna(study_approved):
+            study_approved = None
+        else:
+            study_approved = str(study_approved)
 
         records.append((
             row["employee_id"],
@@ -140,7 +158,11 @@ def import_nominal_roll(connection, dataframe):
             row["bank_name"],
             str(row["account_number"]),
             row["appointment_date"],
-            row["employment_status"]
+            row["employment_status"],
+            row.get("study_leave_status"),
+            study_start,
+            study_end,
+            study_approved
         ))
 
     cursor.executemany(query, records)

@@ -50,6 +50,10 @@ CREATE TABLE nominal_roll (
     account_number VARCHAR(20),
     appointment_date DATE,
     employment_status VARCHAR(50),
+    study_leave_status VARCHAR(50),
+    study_leave_start DATE,
+    study_leave_end DATE,
+    study_leave_approved VARCHAR(10),
 
     INDEX idx_nominal_employee_id (employee_id),
     INDEX idx_nominal_account (account_number),

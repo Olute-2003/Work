@@ -94,9 +94,11 @@ def main():
             "budgeted_amount"
         ].sum()
 
-        total_payroll = payroll[
+        monthly_payroll = payroll[
             "net_salary"
         ].sum()
+
+        annualized_payroll = monthly_payroll * 12
 
         total_salary_excess = (
             salary["salary_difference"].sum()
@@ -169,23 +171,28 @@ def main():
         )
 
         print(
-            f"Total reported net payroll: "
-            f"₦{total_payroll:,.2f}"
+            f"Monthly net payroll:        "
+            f"₦{monthly_payroll:,.2f}"
+        )
+
+        print(
+            f"Annualized net payroll:     "
+            f"₦{annualized_payroll:,.2f}"
         )
 
         print(
             f"Budget remaining:           "
-            f"₦{total_budget - total_payroll:,.2f}"
+            f"₦{total_budget - annualized_payroll:,.2f}"
         )
 
         payroll_percentage = (
-            total_payroll / total_budget * 100
+            annualized_payroll / total_budget * 100
             if total_budget > 0
             else 0
         )
 
         print(
-            f"Payroll as % of budget:     "
+            f"Annualized Payroll % Budget: "
             f"{payroll_percentage:.2f}%"
         )
 
@@ -265,13 +272,18 @@ def main():
                 COALESCE(
                     SUM(p.net_salary),
                     0
-                ) AS payroll_amount,
+                ) AS monthly_payroll,
 
-                b.budgeted_amount -
                 COALESCE(
                     SUM(p.net_salary),
                     0
-                ) AS variance
+                ) * 12 AS annualized_payroll,
+
+                b.budgeted_amount -
+                (COALESCE(
+                    SUM(p.net_salary),
+                    0
+                ) * 12) AS variance
 
             FROM state_budget b
 
@@ -321,9 +333,10 @@ def main():
                 "Biometric Records",
                 "State Budget Records",
                 "Total State Budget",
-                "Total Reported Net Payroll",
+                "Monthly Net Payroll",
+                "Annualized Net Payroll",
                 "Budget Remaining",
-                "Payroll Percentage of Budget",
+                "Annualized Payroll Percentage of Budget",
                 "Inactive Employees Paid",
                 "Multiple Payroll Points",
                 "Duplicate Bank Accounts",
@@ -340,8 +353,9 @@ def main():
                 len(biometric),
                 len(budget),
                 total_budget,
-                total_payroll,
-                total_budget - total_payroll,
+                monthly_payroll,
+                annualized_payroll,
+                total_budget - annualized_payroll,
                 payroll_percentage,
                 len(inactive),
                 len(multiple),

@@ -1,28 +1,20 @@
 import os
 import pandas as pd
 from database import get_connection
+from import_data import (
+    import_payroll,
+    import_nominal_roll,
+    import_biometric,
+    import_state_budget
+)
 
 
 # ============================================================
 # CONFIGURATION
 # ============================================================
 
-RAW_DATA_DIR = os.path.join(
-    "data",
-    "raw"
-)
-
-
-# ============================================================
-# DATASET CONFIGURATION
-# ============================================================
-
-DATASETS = {
-    "nominal_roll": "nominal_roll.csv",
-    "payroll": "payroll.csv",
-    "biometric_enrolment": "biometric_enrolment.csv",
-    "state_budget": "state_budget.csv"
-}
+BASE_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+RAW_DATA_DIR = os.path.join(BASE_DIR, "data", "raw")
 
 
 # ============================================================
@@ -45,101 +37,38 @@ def load_data():
         print("RELOADING PAYROLL AUDIT DATA")
         print("=" * 70)
 
-        # ----------------------------------------------------
-        # Disable foreign-key checks temporarily
-        # ----------------------------------------------------
+        cursor.execute("SET FOREIGN_KEY_CHECKS = 0")
 
-        cursor.execute(
-            "SET FOREIGN_KEY_CHECKS = 0"
-        )
+        tables = ["payroll", "nominal_roll", "biometric_enrolment", "state_budget"]
+        for table in tables:
+            print(f"Clearing table: {table}")
+            cursor.execute(f"TRUNCATE TABLE `{table}`")
 
-        # ----------------------------------------------------
-        # Clear existing data
-        # ----------------------------------------------------
-
-        for table in DATASETS:
-
-            print(
-                f"Clearing table: {table}"
-            )
-
-            cursor.execute(
-                f"TRUNCATE TABLE `{table}`"
-            )
-
-        # ----------------------------------------------------
-        # Load each CSV
-        # ----------------------------------------------------
-
-        for table, filename in DATASETS.items():
-
-            filepath = os.path.join(
-                RAW_DATA_DIR,
-                filename
-            )
-
-            print()
-            print(
-                f"Loading {filename}..."
-            )
-
-            if not os.path.exists(filepath):
-
-                print(
-                    f"WARNING: File not found: {filepath}"
-                )
-
-                continue
-
-            df = pd.read_csv(filepath)
-
-            columns = list(df.columns)
-
-            column_names = ", ".join(
-                f"`{column}`"
-                for column in columns
-            )
-
-            placeholders = ", ".join(
-                ["%s"] * len(columns)
-            )
-
-            query = f"""
-                INSERT INTO `{table}`
-                ({column_names})
-                VALUES ({placeholders})
-            """
-
-            records = []
-
-            for _, row in df.iterrows():
-
-                record = tuple(
-                    None if pd.isna(value)
-                    else value
-                    for value in row
-                )
-
-                records.append(record)
-
-            cursor.executemany(
-                query,
-                records
-            )
-
-            print(
-                f"Inserted {len(records)} records."
-            )
-
-        # ----------------------------------------------------
-        # Restore foreign-key checks
-        # ----------------------------------------------------
-
-        cursor.execute(
-            "SET FOREIGN_KEY_CHECKS = 1"
-        )
-
+        cursor.execute("SET FOREIGN_KEY_CHECKS = 1")
         connection.commit()
+        cursor.close()
+
+        payroll_df = pd.read_csv(
+            os.path.join(RAW_DATA_DIR, "payroll.csv"),
+            dtype={"account_number": str}
+        )
+        import_payroll(connection, payroll_df)
+
+        nominal_df = pd.read_csv(
+            os.path.join(RAW_DATA_DIR, "nominal_roll.csv"),
+            dtype={"account_number": str}
+        )
+        import_nominal_roll(connection, nominal_df)
+
+        biometric_df = pd.read_csv(
+            os.path.join(RAW_DATA_DIR, "biometric_enrolment.csv")
+        )
+        import_biometric(connection, biometric_df)
+
+        budget_df = pd.read_csv(
+            os.path.join(RAW_DATA_DIR, "state_budget.csv")
+        )
+        import_state_budget(connection, budget_df)
 
         print()
         print("=" * 70)
@@ -156,7 +85,6 @@ def load_data():
 
     finally:
 
-        cursor.close()
         connection.close()
 
         print("MySQL connection closed.")
