@@ -1,0 +1,81 @@
+employee_id,employee_name,financial_exposure,rules_triggered,risk_level,finding
+EMP01744,John Akinyemi,989000.0,RULE 002 - Multiple payroll points,HIGH,Employee associated with one or more financial audit exceptions
+EMP00449,Joseph Williams,839500.0,RULE 002 - Multiple payroll points,HIGH,Employee associated with one or more financial audit exceptions
+EMP02749,Sarah Mohammed,828000.0,RULE 002 - Multiple payroll points,HIGH,Employee associated with one or more financial audit exceptions
+EMP03898,Peter Igbinovia,805000.0,RULE 002 - Multiple payroll points,HIGH,Employee associated with one or more financial audit exceptions
+EMP01982,Musa Ibrahim,782000.0,RULE 002 - Multiple payroll points,HIGH,Employee associated with one or more financial audit exceptions
+EMP01269,Ruth Ogunleye,678500.0,RULE 002 - Multiple payroll points,HIGH,Employee associated with one or more financial audit exceptions
+EMP00609,Peter Mohammed,621000.0,RULE 002 - Multiple payroll points,HIGH,Employee associated with one or more financial audit exceptions
+EMP04243,Yusuf Yusuf,529000.0,RULE 002 - Multiple payroll points,HIGH,Employee associated with one or more financial audit exceptions
+EMP03396,Grace Ojo,506000.0,RULE 002 - Multiple payroll points,HIGH,Employee associated with one or more financial audit exceptions
+EMP01747,Anthony Igbinovia,471500.0,RULE 002 - Multiple payroll points,HIGH,Employee associated with one or more financial audit exceptions
+EMP00214,Joseph Olawale,460000.0,RULE 002 - Multiple payroll points,HIGH,Employee associated with one or more financial audit exceptions
+EMP01317,Joy Okafor,437000.0,RULE 002 - Multiple payroll points,HIGH,Employee associated with one or more financial audit exceptions
+EMP03652,Mary Adeyemi,425500.0,RULE 002 - Multiple payroll points,HIGH,Employee associated with one or more financial audit exceptions
+EMP00839,Esther Akinyemi,414000.0,RULE 001 - Inactive but paid,HIGH,Employee associated with one or more financial audit exceptions
+EMP03600,Fatima Johnson,408250.0,RULE 001 - Inactive but paid,HIGH,Employee associated with one or more financial audit exceptions
+EMP04122,Elizabeth Akinyemi,396750.0,RULE 001 - Inactive but paid,HIGH,Employee associated with one or more financial audit exceptions
+EMP02543,Elizabeth Ogunleye,379500.0,RULE 002 - Multiple payroll points,HIGH,Employee associated with one or more financial audit exceptions
+EMP02516,Sarah Igbinovia,368000.0,RULE 001 - Inactive but paid,HIGH,Employee associated with one or more financial audit exceptions
+EMP02422,Victor Ojo,333500.0,RULE 002 - Multiple payroll points,HIGH,Employee associated with one or more financial audit exceptions
+EMP01963,Aisha Aliyu,281750.0,RULE 001 - Inactive but paid,HIGH,Employee associated with one or more financial audit exceptions
+EMP03162,Samuel Okafor,276000.0,RULE 001 - Inactive but paid,HIGH,Employee associated with one or more financial audit exceptions
+EMP01756,Anthony Ojo,276000.0,RULE 001 - Inactive but paid,HIGH,Employee associated with one or more financial audit exceptions
+EMP04867,Victor Akinyemi,276000.0,RULE 001 - Inactive but paid,HIGH,Employee associated with one or more financial audit exceptions
+EMP03907,Ruth Okafor,276000.0,RULE 001 - Inactive but paid,HIGH,Employee associated with one or more financial audit exceptions
+EMP04967,Fatima Abdullahi,270250.0,RULE 001 - Inactive but paid,HIGH,Employee associated with one or more financial audit exceptions
+EMP04636,Daniel Akinyemi,264500.0,RULE 001 - Inactive but paid,HIGH,Employee associated with one or more financial audit exceptions
+EMP03774,Emeka Okafor,264500.0,RULE 001 - Inactive but paid,HIGH,Employee associated with one or more financial audit exceptions
+EMP00030,Mary Okafor,235750.0,RULE 001 - Inactive but paid,HIGH,Employee associated with one or more financial audit exceptions
+EMP02660,John Yusuf,230000.0,RULE 001 - Inactive but paid,HIGH,Employee associated with one or more financial audit exceptions
+EMP03586,Mary Olawale,207000.0,RULE 001 - Inactive but paid,HIGH,Employee associated with one or more financial audit exceptions
+EMP03099,Musa Omoregie,205000.0,RULE 005 - Salary anomaly,HIGH,Employee associated with one or more financial audit exceptions
+EMP00066,Yusuf Omoregie,201250.0,RULE 001 - Inactive but paid,HIGH,Employee associated with one or more financial audit exceptions
+EMP02100,Chinedu Ojo,201250.0,RULE 001 - Inactive but paid,HIGH,Employee associated with one or more financial audit exceptions
+EMP00286,Chinedu Williams,185000.0,RULE 005 - Salary anomaly,HIGH,Employee associated with one or more financial audit exceptions
+EMP00546,John Eze,167500.0,RULE 005 - Salary anomaly,HIGH,Employee associated with one or more financial audit exceptions
+EMP04961,Daniel Akinyemi,165000.0,RULE 005 - Salary anomaly,HIGH,Employee associated with one or more financial audit exceptions
+EMP01516,John Okoro,162500.0,RULE 005 - Salary anomaly,HIGH,Employee associated with one or more financial audit exceptions
+EMP04843,Samuel Yusuf,161000.0,RULE 001 - Inactive but paid,HIGH,Employee associated with one or more financial audit exceptions
+EMP01632,Anthony Osagie,152500.0,RULE 005 - Salary anomaly,HIGH,Employee associated with one or more financial audit exceptions
+EMP02252,Elizabeth Ogunleye,140000.0,RULE 005 - Salary anomaly,HIGH,Employee associated with one or more financial audit exceptions
+EMP01743,Peter Ogunleye,140000.0,RULE 005 - Salary anomaly,HIGH,Employee associated with one or more financial audit exceptions
+EMP00757,Musa Osagie,137500.0,RULE 005 - Salary anomaly,HIGH,Employee associated with one or more financial audit exceptions
+EMP00502,Mary Akinyemi,132500.0,RULE 005 - Salary anomaly,HIGH,Employee associated with one or more financial audit exceptions
+EMP03758,David Adeyemi,127500.0,RULE 005 - Salary anomaly,HIGH,Employee associated with one or more financial audit exceptions
+EMP04316,Chinedu Ibrahim,126500.0,RULE 001 - Inactive but paid,HIGH,Employee associated with one or more financial audit exceptions
+EMP00394,Aisha Adeyemi,126500.0,RULE 001 - Inactive but paid,HIGH,Employee associated with one or more financial audit exceptions
+EMP00867,Yusuf Omoregie,117500.0,RULE 005 - Salary anomaly,HIGH,Employee associated with one or more financial audit exceptions
+EMP01000,Blessing Igbinovia,110000.0,RULE 005 - Salary anomaly,HIGH,Employee associated with one or more financial audit exceptions
+EMP04555,Mary Ibrahim,92500.0,RULE 005 - Salary anomaly,HIGH,Employee associated with one or more financial audit exceptions
+EMP02628,John Osagie,90000.0,RULE 005 - Salary anomaly,HIGH,Employee associated with one or more financial audit exceptions
+EMP01588,Mary Eze,80000.0,RULE 005 - Salary anomaly,HIGH,Employee associated with one or more financial audit exceptions
+EMP02060,Ruth Adebayo,80000.0,RULE 005 - Salary anomaly,HIGH,Employee associated with one or more financial audit exceptions
+EMP01937,John Osagie,75000.0,RULE 005 - Salary anomaly,HIGH,Employee associated with one or more financial audit exceptions
+EMP00400,Aisha Akinyemi,70000.0,RULE 005 - Salary anomaly,HIGH,Employee associated with one or more financial audit exceptions
+EMP02341,Chinedu Johnson,67500.0,RULE 005 - Salary anomaly,HIGH,Employee associated with one or more financial audit exceptions
+EMP03276,Anthony Ojo,67500.0,RULE 005 - Salary anomaly,HIGH,Employee associated with one or more financial audit exceptions
+EMP04128,Sarah Ekhator,67500.0,RULE 005 - Salary anomaly,HIGH,Employee associated with one or more financial audit exceptions
+EMP01469,Esther Olawale,67500.0,RULE 005 - Salary anomaly,HIGH,Employee associated with one or more financial audit exceptions
+EMP04413,Grace Omoregie,67500.0,RULE 005 - Salary anomaly,HIGH,Employee associated with one or more financial audit exceptions
+EMP03122,Daniel Adeyemi,52500.0,RULE 005 - Salary anomaly,HIGH,Employee associated with one or more financial audit exceptions
+EMP02013,Mary Ekhator,0.0,RULE 003 - Duplicate bank account,MEDIUM,Employee associated with one or more financial audit exceptions
+EMP03182,Abdulrahman Igbinovia,0.0,RULE 003 - Duplicate bank account,MEDIUM,Employee associated with one or more financial audit exceptions
+EMP00488,Esther Adeyemi,0.0,RULE 003 - Duplicate bank account,MEDIUM,Employee associated with one or more financial audit exceptions
+EMP03978,Aisha Aliyu,0.0,RULE 003 - Duplicate bank account,MEDIUM,Employee associated with one or more financial audit exceptions
+EMP01900,John Ogunleye,0.0,RULE 003 - Duplicate bank account,MEDIUM,Employee associated with one or more financial audit exceptions
+EMP00318,Ibrahim Aliyu,0.0,RULE 003 - Duplicate bank account,MEDIUM,Employee associated with one or more financial audit exceptions
+EMP02053,Peter Okoro,0.0,RULE 003 - Duplicate bank account,MEDIUM,Employee associated with one or more financial audit exceptions
+EMP03562,Victor Johnson,0.0,RULE 003 - Duplicate bank account,MEDIUM,Employee associated with one or more financial audit exceptions
+EMP00232,Daniel Okoro,0.0,RULE 003 - Duplicate bank account,MEDIUM,Employee associated with one or more financial audit exceptions
+EMP00460,Joy Ibrahim,0.0,RULE 003 - Duplicate bank account,MEDIUM,Employee associated with one or more financial audit exceptions
+EMP03735,Peter Yusuf,0.0,RULE 003 - Duplicate bank account,MEDIUM,Employee associated with one or more financial audit exceptions
+EMP04718,Michael Okafor,0.0,RULE 003 - Duplicate bank account,MEDIUM,Employee associated with one or more financial audit exceptions
+EMP00206,Anthony Ibrahim,0.0,RULE 003 - Duplicate bank account,MEDIUM,Employee associated with one or more financial audit exceptions
+EMP04678,Emeka Osagie,0.0,RULE 003 - Duplicate bank account,MEDIUM,Employee associated with one or more financial audit exceptions
+EMP03148,David Akinyemi,0.0,RULE 003 - Duplicate bank account,MEDIUM,Employee associated with one or more financial audit exceptions
+EMP04892,Ruth Okoro,0.0,RULE 003 - Duplicate bank account,MEDIUM,Employee associated with one or more financial audit exceptions
+EMP00187,Fatima Ekhator,0.0,RULE 003 - Duplicate bank account,MEDIUM,Employee associated with one or more financial audit exceptions
+EMP02712,Joseph Abdullahi,0.0,RULE 003 - Duplicate bank account,MEDIUM,Employee associated with one or more financial audit exceptions
+EMP03501,Michael Johnson,0.0,RULE 003 - Duplicate bank account,MEDIUM,Employee associated with one or more financial audit exceptions
+EMP02415,Yusuf Abdullahi,0.0,RULE 003 - Duplicate bank account,MEDIUM,Employee associated with one or more financial audit exceptions

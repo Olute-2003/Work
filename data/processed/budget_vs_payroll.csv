@@ -1,0 +1,9 @@
+government_parastatal,budget_year,budgeted_amount,monthly_basic_salary,monthly_allowances,monthly_net_salary,annualized_basic_salary,annualized_allowances,annualized_net_salary,budget_variance,status,risk_level,finding
+Deputy Governor's Office,2026,50000000.0,0.0,0.0,0.0,0.0,0.0,0.0,50000000.0,WITHIN BUDGET,LOW,Annualized payroll expenditure is within approved annual budget
+Governor's Office,2026,100000000.0,0.0,0.0,0.0,0.0,0.0,0.0,100000000.0,WITHIN BUDGET,LOW,Annualized payroll expenditure is within approved annual budget
+Ministry of Agriculture,2026,450000000.0,152275000.0,30455000.0,175116250.0,1827300000.0,365460000.0,2101395000.0,-1651395000.0,OVER BUDGET,HIGH,Annualized payroll expenditure exceeds approved annual budget
+Ministry of Education,2026,500000000.0,171462500.0,34292500.0,197181875.0,2057550000.0,411510000.0,2366182500.0,-1866182500.0,OVER BUDGET,HIGH,Annualized payroll expenditure exceeds approved annual budget
+Ministry of Finance,2026,400000000.0,168870000.0,33774000.0,194200500.0,2026440000.0,405288000.0,2330406000.0,-1930406000.0,OVER BUDGET,HIGH,Annualized payroll expenditure exceeds approved annual budget
+Ministry of Health,2026,750000000.0,172702500.0,34540500.0,198607875.0,2072430000.0,414486000.0,2383294500.0,-1633294500.0,OVER BUDGET,HIGH,Annualized payroll expenditure exceeds approved annual budget
+Ministry of Information,2026,250000000.0,169160000.0,33832000.0,194534000.0,2029920000.0,405984000.0,2334408000.0,-2084408000.0,OVER BUDGET,HIGH,Annualized payroll expenditure exceeds approved annual budget
+Ministry of Works,2026,600000000.0,172320000.0,34464000.0,198168000.0,2067840000.0,413568000.0,2378016000.0,-1778016000.0,OVER BUDGET,HIGH,Annualized payroll expenditure exceeds approved annual budget

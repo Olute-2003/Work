@@ -1,0 +1,21 @@
+employee_id,employee_name,department,place_of_assignment,employment_status,basic_salary,allowances,deductions,net_salary,payment_month,risk_level,finding
+EMP00030,Mary Okafor,Ministry of Information,Administrative Office,Inactive,205000.0,41000.0,10250.0,235750.0,2026-07,HIGH,Inactive employee receiving salary
+EMP00066,Yusuf Omoregie,Ministry of Finance,Administrative Office,Inactive,175000.0,35000.0,8750.0,201250.0,2026-07,HIGH,Inactive employee receiving salary
+EMP00394,Aisha Adeyemi,Ministry of Finance,Administrative Office,Inactive,110000.0,22000.0,5500.0,126500.0,2026-07,HIGH,Inactive employee receiving salary
+EMP00839,Esther Akinyemi,Ministry of Works,Administrative Office,Inactive,360000.0,72000.0,18000.0,414000.0,2026-07,HIGH,Inactive employee receiving salary
+EMP01756,Anthony Ojo,Ministry of Environment,Head Office,Inactive,240000.0,48000.0,12000.0,276000.0,2026-07,HIGH,Inactive employee receiving salary
+EMP01963,Aisha Aliyu,Ministry of Environment,State Secretariat,Inactive,245000.0,49000.0,12250.0,281750.0,2026-07,HIGH,Inactive employee receiving salary
+EMP02100,Chinedu Ojo,Ministry of Agriculture,Government Specialist Hospital,Inactive,175000.0,35000.0,8750.0,201250.0,2026-07,HIGH,Inactive employee receiving salary
+EMP02516,Sarah Igbinovia,Ministry of Health,State Secretariat,Inactive,320000.0,64000.0,16000.0,368000.0,2026-07,HIGH,Inactive employee receiving salary
+EMP02660,John Yusuf,Ministry of Finance,State Secretariat,Inactive,200000.0,40000.0,10000.0,230000.0,2026-07,HIGH,Inactive employee receiving salary
+EMP03162,Samuel Okafor,Ministry of Environment,Head Office,Inactive,240000.0,48000.0,12000.0,276000.0,2026-07,HIGH,Inactive employee receiving salary
+EMP03586,Mary Olawale,Ministry of Agriculture,General Hospital,Inactive,180000.0,36000.0,9000.0,207000.0,2026-07,HIGH,Inactive employee receiving salary
+EMP03600,Fatima Johnson,Ministry of Environment,Head Office,Inactive,355000.0,71000.0,17750.0,408250.0,2026-07,HIGH,Inactive employee receiving salary
+EMP03774,Emeka Okafor,Ministry of Agriculture,Head Office,Inactive,230000.0,46000.0,11500.0,264500.0,2026-07,HIGH,Inactive employee receiving salary
+EMP03907,Ruth Okafor,Ministry of Environment,General Hospital,Inactive,240000.0,48000.0,12000.0,276000.0,2026-07,HIGH,Inactive employee receiving salary
+EMP04122,Elizabeth Akinyemi,Ministry of Finance,Administrative Office,Inactive,345000.0,69000.0,17250.0,396750.0,2026-07,HIGH,Inactive employee receiving salary
+EMP04316,Chinedu Ibrahim,Ministry of Finance,Local Government Office,Inactive,110000.0,22000.0,5500.0,126500.0,2026-07,HIGH,Inactive employee receiving salary
+EMP04636,Daniel Akinyemi,Ministry of Agriculture,Head Office,Inactive,230000.0,46000.0,11500.0,264500.0,2026-07,HIGH,Inactive employee receiving salary
+EMP04843,Samuel Yusuf,Ministry of Environment,Head Office,Inactive,140000.0,28000.0,7000.0,161000.0,2026-07,HIGH,Inactive employee receiving salary
+EMP04867,Victor Akinyemi,Ministry of Agriculture,Government Specialist Hospital,Inactive,240000.0,48000.0,12000.0,276000.0,2026-07,HIGH,Inactive employee receiving salary
+EMP04967,Fatima Abdullahi,Ministry of Environment,Administrative Office,Inactive,235000.0,47000.0,11750.0,270250.0,2026-07,HIGH,Inactive employee receiving salary

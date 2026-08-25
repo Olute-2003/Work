@@ -1,0 +1,16 @@
+employee_id,employee_name,mda_count,mdas,assignment_count,assignments,payroll_records,total_net_salary,risk_level,finding
+EMP00214,Joseph Olawale,2,"Ministry of Education, Ministry of Works",2,"Government Specialist Hospital, Secondary Assignment",2,460000.0,HIGH,Employee appears under multiple government MDAs/departments
+EMP00449,Joseph Williams,2,"Ministry of Agriculture, Ministry of Education",2,"Head Office, Secondary Assignment",2,839500.0,HIGH,Employee appears under multiple government MDAs/departments
+EMP00609,Peter Mohammed,2,"Ministry of Education, Ministry of Environment",2,"General Hospital, Secondary Assignment",2,621000.0,HIGH,Employee appears under multiple government MDAs/departments
+EMP01269,Ruth Ogunleye,2,"Ministry of Education, Ministry of Environment",2,"Local Government Office, Secondary Assignment",2,678500.0,HIGH,Employee appears under multiple government MDAs/departments
+EMP01317,Joy Okafor,2,"Ministry of Education, Ministry of Works",2,"Secondary Assignment, State Secretariat",2,437000.0,HIGH,Employee appears under multiple government MDAs/departments
+EMP01744,John Akinyemi,2,"Ministry of Education, Ministry of Finance",2,"Local Government Office, Secondary Assignment",2,989000.0,HIGH,Employee appears under multiple government MDAs/departments
+EMP01747,Anthony Igbinovia,2,"Ministry of Education, Ministry of Environment",2,"General Hospital, Secondary Assignment",2,471500.0,HIGH,Employee appears under multiple government MDAs/departments
+EMP01982,Musa Ibrahim,2,"Ministry of Education, Ministry of Health",2,"Administrative Office, Secondary Assignment",2,782000.0,HIGH,Employee appears under multiple government MDAs/departments
+EMP02422,Victor Ojo,2,"Ministry of Education, Ministry of Finance",2,"Head Office, Secondary Assignment",2,333500.0,HIGH,Employee appears under multiple government MDAs/departments
+EMP02543,Elizabeth Ogunleye,2,"Ministry of Education, Ministry of Health",2,"Head Office, Secondary Assignment",2,379500.0,HIGH,Employee appears under multiple government MDAs/departments
+EMP02749,Sarah Mohammed,2,"Ministry of Education, Ministry of Health",2,"Local Government Office, Secondary Assignment",2,828000.0,HIGH,Employee appears under multiple government MDAs/departments
+EMP03396,Grace Ojo,2,"Ministry of Education, Ministry of Information",2,"Local Government Office, Secondary Assignment",2,506000.0,HIGH,Employee appears under multiple government MDAs/departments
+EMP03652,Mary Adeyemi,2,"Ministry of Education, Ministry of Finance",2,"Government Specialist Hospital, Secondary Assignment",2,425500.0,HIGH,Employee appears under multiple government MDAs/departments
+EMP03898,Peter Igbinovia,2,"Ministry of Agriculture, Ministry of Education",2,"General Hospital, Secondary Assignment",2,805000.0,HIGH,Employee appears under multiple government MDAs/departments
+EMP04243,Yusuf Yusuf,2,"Ministry of Education, Ministry of Justice",2,"General Hospital, Secondary Assignment",2,529000.0,HIGH,Employee appears under multiple government MDAs/departments

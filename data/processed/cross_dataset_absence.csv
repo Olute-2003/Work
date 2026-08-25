@@ -1,0 +1,71 @@
+employee_id,in_payroll,in_nominal_roll,in_biometric,classification,risk_level,finding
+EMP00041,True,True,False,Missing Biometric,HIGH,Employee missing biometric enrolment record
+EMP00066,True,True,False,Missing Biometric,HIGH,Employee missing biometric enrolment record
+EMP00107,True,False,False,Payroll Only - High Risk,CRITICAL,Potential ghost worker - payroll record without corresponding nominal roll record
+EMP00178,True,True,False,Missing Biometric,HIGH,Employee missing biometric enrolment record
+EMP00229,True,False,False,Payroll Only - High Risk,CRITICAL,Potential ghost worker - payroll record without corresponding nominal roll record
+EMP00334,True,False,False,Payroll Only - High Risk,CRITICAL,Potential ghost worker - payroll record without corresponding nominal roll record
+EMP00373,True,True,False,Missing Biometric,HIGH,Employee missing biometric enrolment record
+EMP00408,True,True,False,Missing Biometric,HIGH,Employee missing biometric enrolment record
+EMP00426,True,True,False,Missing Biometric,HIGH,Employee missing biometric enrolment record
+EMP00487,True,False,False,Payroll Only - High Risk,CRITICAL,Potential ghost worker - payroll record without corresponding nominal roll record
+EMP00502,True,False,False,Payroll Only - High Risk,CRITICAL,Potential ghost worker - payroll record without corresponding nominal roll record
+EMP00518,True,True,False,Missing Biometric,HIGH,Employee missing biometric enrolment record
+EMP00590,True,False,False,Payroll Only - High Risk,CRITICAL,Potential ghost worker - payroll record without corresponding nominal roll record
+EMP00603,True,True,False,Missing Biometric,HIGH,Employee missing biometric enrolment record
+EMP00627,True,True,False,Missing Biometric,HIGH,Employee missing biometric enrolment record
+EMP00643,True,False,False,Payroll Only - High Risk,CRITICAL,Potential ghost worker - payroll record without corresponding nominal roll record
+EMP00706,True,False,False,Payroll Only - High Risk,CRITICAL,Potential ghost worker - payroll record without corresponding nominal roll record
+EMP00726,True,True,False,Missing Biometric,HIGH,Employee missing biometric enrolment record
+EMP00795,True,False,False,Payroll Only - High Risk,CRITICAL,Potential ghost worker - payroll record without corresponding nominal roll record
+EMP00879,True,True,False,Missing Biometric,HIGH,Employee missing biometric enrolment record
+EMP00916,True,False,False,Payroll Only - High Risk,CRITICAL,Potential ghost worker - payroll record without corresponding nominal roll record
+EMP00927,True,False,False,Payroll Only - High Risk,CRITICAL,Potential ghost worker - payroll record without corresponding nominal roll record
+EMP00953,True,True,False,Missing Biometric,HIGH,Employee missing biometric enrolment record
+EMP01001,True,True,False,Missing Biometric,HIGH,Employee missing biometric enrolment record
+EMP01056,True,False,False,Payroll Only - High Risk,CRITICAL,Potential ghost worker - payroll record without corresponding nominal roll record
+EMP01074,True,False,False,Payroll Only - High Risk,CRITICAL,Potential ghost worker - payroll record without corresponding nominal roll record
+EMP01085,True,False,False,Payroll Only - High Risk,CRITICAL,Potential ghost worker - payroll record without corresponding nominal roll record
+EMP01118,True,False,False,Payroll Only - High Risk,CRITICAL,Potential ghost worker - payroll record without corresponding nominal roll record
+EMP01497,True,True,False,Missing Biometric,HIGH,Employee missing biometric enrolment record
+EMP01502,True,False,False,Payroll Only - High Risk,CRITICAL,Potential ghost worker - payroll record without corresponding nominal roll record
+EMP01601,True,False,False,Payroll Only - High Risk,CRITICAL,Potential ghost worker - payroll record without corresponding nominal roll record
+EMP01745,True,False,False,Payroll Only - High Risk,CRITICAL,Potential ghost worker - payroll record without corresponding nominal roll record
+EMP01753,True,True,False,Missing Biometric,HIGH,Employee missing biometric enrolment record
+EMP01804,True,True,False,Missing Biometric,HIGH,Employee missing biometric enrolment record
+EMP01825,True,True,False,Missing Biometric,HIGH,Employee missing biometric enrolment record
+EMP01898,True,True,False,Missing Biometric,HIGH,Employee missing biometric enrolment record
+EMP02031,True,True,False,Missing Biometric,HIGH,Employee missing biometric enrolment record
+EMP02111,True,True,False,Missing Biometric,HIGH,Employee missing biometric enrolment record
+EMP02261,True,True,False,Missing Biometric,HIGH,Employee missing biometric enrolment record
+EMP02414,True,False,False,Payroll Only - High Risk,CRITICAL,Potential ghost worker - payroll record without corresponding nominal roll record
+EMP02465,True,False,False,Payroll Only - High Risk,CRITICAL,Potential ghost worker - payroll record without corresponding nominal roll record
+EMP02469,True,False,False,Payroll Only - High Risk,CRITICAL,Potential ghost worker - payroll record without corresponding nominal roll record
+EMP02587,True,False,False,Payroll Only - High Risk,CRITICAL,Potential ghost worker - payroll record without corresponding nominal roll record
+EMP02610,True,True,False,Missing Biometric,HIGH,Employee missing biometric enrolment record
+EMP02654,True,False,False,Payroll Only - High Risk,CRITICAL,Potential ghost worker - payroll record without corresponding nominal roll record
+EMP02655,True,True,False,Missing Biometric,HIGH,Employee missing biometric enrolment record
+EMP02816,True,True,False,Missing Biometric,HIGH,Employee missing biometric enrolment record
+EMP02936,True,True,False,Missing Biometric,HIGH,Employee missing biometric enrolment record
+EMP02939,True,True,False,Missing Biometric,HIGH,Employee missing biometric enrolment record
+EMP03022,True,False,False,Payroll Only - High Risk,CRITICAL,Potential ghost worker - payroll record without corresponding nominal roll record
+EMP03050,True,False,False,Payroll Only - High Risk,CRITICAL,Potential ghost worker - payroll record without corresponding nominal roll record
+EMP03180,True,True,False,Missing Biometric,HIGH,Employee missing biometric enrolment record
+EMP03191,True,True,False,Missing Biometric,HIGH,Employee missing biometric enrolment record
+EMP03203,True,True,False,Missing Biometric,HIGH,Employee missing biometric enrolment record
+EMP03252,True,True,False,Missing Biometric,HIGH,Employee missing biometric enrolment record
+EMP03352,True,False,False,Payroll Only - High Risk,CRITICAL,Potential ghost worker - payroll record without corresponding nominal roll record
+EMP03544,True,False,False,Payroll Only - High Risk,CRITICAL,Potential ghost worker - payroll record without corresponding nominal roll record
+EMP03637,True,True,False,Missing Biometric,HIGH,Employee missing biometric enrolment record
+EMP03677,True,True,False,Missing Biometric,HIGH,Employee missing biometric enrolment record
+EMP03894,True,True,False,Missing Biometric,HIGH,Employee missing biometric enrolment record
+EMP04067,True,False,False,Payroll Only - High Risk,CRITICAL,Potential ghost worker - payroll record without corresponding nominal roll record
+EMP04144,True,True,False,Missing Biometric,HIGH,Employee missing biometric enrolment record
+EMP04329,True,True,False,Missing Biometric,HIGH,Employee missing biometric enrolment record
+EMP04344,True,True,False,Missing Biometric,HIGH,Employee missing biometric enrolment record
+EMP04360,True,True,False,Missing Biometric,HIGH,Employee missing biometric enrolment record
+EMP04523,True,True,False,Missing Biometric,HIGH,Employee missing biometric enrolment record
+EMP04685,True,False,False,Payroll Only - High Risk,CRITICAL,Potential ghost worker - payroll record without corresponding nominal roll record
+EMP04767,True,True,False,Missing Biometric,HIGH,Employee missing biometric enrolment record
+EMP04768,True,False,False,Payroll Only - High Risk,CRITICAL,Potential ghost worker - payroll record without corresponding nominal roll record
+EMP04810,True,True,False,Missing Biometric,HIGH,Employee missing biometric enrolment record

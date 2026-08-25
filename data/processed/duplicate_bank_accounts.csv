@@ -1,0 +1,11 @@
+bank_name,account_number,employee_count,employee_ids,employee_names,total_net_salary,risk_level,finding
+Access Bank,9000000001,2,"EMP00318, EMP02013","Ibrahim Aliyu, Mary Ekhator",678500.0,HIGH,Multiple employees sharing the same bank account
+Access Bank,9000000009,2,"EMP03182, EMP03978","Abdulrahman Igbinovia, Aisha Aliyu",644000.0,HIGH,Multiple employees sharing the same bank account
+FCMB,9000000007,2,"EMP01900, EMP02415","John Ogunleye, Yusuf Abdullahi",897000.0,HIGH,Multiple employees sharing the same bank account
+Fidelity Bank,9000000006,2,"EMP02053, EMP03562","Peter Okoro, Victor Johnson",661250.0,HIGH,Multiple employees sharing the same bank account
+First Bank,9000000003,2,"EMP00232, EMP00460","Daniel Okoro, Joy Ibrahim",339250.0,HIGH,Multiple employees sharing the same bank account
+GTBank,9000000002,2,"EMP00488, EMP03735","Esther Adeyemi, Peter Yusuf",506000.0,HIGH,Multiple employees sharing the same bank account
+GTBank,9000000010,2,"EMP00206, EMP04678","Anthony Ibrahim, Emeka Osagie",534750.0,HIGH,Multiple employees sharing the same bank account
+UBA,9000000004,2,"EMP03148, EMP04892","David Akinyemi, Ruth Okoro",776250.0,HIGH,Multiple employees sharing the same bank account
+Union Bank,9000000008,2,"EMP00187, EMP02712","Fatima Ekhator, Joseph Abdullahi",379500.0,HIGH,Multiple employees sharing the same bank account
+Zenith Bank,9000000005,2,"EMP03501, EMP04718","Michael Johnson, Michael Okafor",598000.0,HIGH,Multiple employees sharing the same bank account

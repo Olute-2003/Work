@@ -1,0 +1,16 @@
+employee_id,employee_name,payroll_records,assignment_points,departments,bank_accounts,total_net_salary,risk_level,finding
+EMP00214,Joseph Olawale,2,2,2,1,460000.0,HIGH,Employee appears at multiple payroll points
+EMP00449,Joseph Williams,2,2,2,1,839500.0,HIGH,Employee appears at multiple payroll points
+EMP00609,Peter Mohammed,2,2,2,1,621000.0,HIGH,Employee appears at multiple payroll points
+EMP01269,Ruth Ogunleye,2,2,2,1,678500.0,HIGH,Employee appears at multiple payroll points
+EMP01317,Joy Okafor,2,2,2,1,437000.0,HIGH,Employee appears at multiple payroll points
+EMP01744,John Akinyemi,2,2,2,1,989000.0,HIGH,Employee appears at multiple payroll points
+EMP01747,Anthony Igbinovia,2,2,2,1,471500.0,HIGH,Employee appears at multiple payroll points
+EMP01982,Musa Ibrahim,2,2,2,1,782000.0,HIGH,Employee appears at multiple payroll points
+EMP02422,Victor Ojo,2,2,2,1,333500.0,HIGH,Employee appears at multiple payroll points
+EMP02543,Elizabeth Ogunleye,2,2,2,1,379500.0,HIGH,Employee appears at multiple payroll points
+EMP02749,Sarah Mohammed,2,2,2,1,828000.0,HIGH,Employee appears at multiple payroll points
+EMP03396,Grace Ojo,2,2,2,1,506000.0,HIGH,Employee appears at multiple payroll points
+EMP03652,Mary Adeyemi,2,2,2,1,425500.0,HIGH,Employee appears at multiple payroll points
+EMP03898,Peter Igbinovia,2,2,2,1,805000.0,HIGH,Employee appears at multiple payroll points
+EMP04243,Yusuf Yusuf,2,2,2,1,529000.0,HIGH,Employee appears at multiple payroll points

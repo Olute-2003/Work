@@ -1,0 +1,46 @@
+employee_id,employee_name,date_of_birth,verification_status,verification_date,biometric_reference,risk_level,finding
+EMP00075,Yusuf Olawale,1966-09-20,FAILED,2026-08-01,BIO-EMP00075,HIGH,Biometric verification failed
+EMP00214,Joseph Olawale,1969-11-14,FAILED,2026-08-01,BIO-EMP00214,HIGH,Biometric verification failed
+EMP00218,Ruth Adebayo,1969-07-01,FAILED,2026-08-01,BIO-EMP00218,HIGH,Biometric verification failed
+EMP00437,Michael Olawale,1998-07-06,FAILED,2026-08-01,BIO-EMP00437,HIGH,Biometric verification failed
+EMP00447,Victor Mohammed,1966-03-01,FAILED,2026-08-01,BIO-EMP00447,HIGH,Biometric verification failed
+EMP00449,Joseph Williams,1991-07-28,FAILED,2026-08-01,BIO-EMP00449,HIGH,Biometric verification failed
+EMP00598,Grace Okafor,1980-05-20,FAILED,2026-08-01,BIO-EMP00598,HIGH,Biometric verification failed
+EMP00609,Peter Mohammed,1986-10-08,FAILED,2026-08-01,BIO-EMP00609,HIGH,Biometric verification failed
+EMP00722,Fatima Ibrahim,1973-03-19,FAILED,2026-08-01,BIO-EMP00722,HIGH,Biometric verification failed
+EMP00772,Victor Ojo,1998-02-18,FAILED,2026-08-01,BIO-EMP00772,HIGH,Biometric verification failed
+EMP01044,Yusuf Omoregie,1975-07-16,FAILED,2026-08-01,BIO-EMP01044,HIGH,Biometric verification failed
+EMP01265,Anthony Johnson,1970-02-11,FAILED,2026-08-01,BIO-EMP01265,HIGH,Biometric verification failed
+EMP01269,Ruth Ogunleye,1987-11-02,FAILED,2026-08-01,BIO-EMP01269,HIGH,Biometric verification failed
+EMP01317,Joy Okafor,1972-01-22,FAILED,2026-08-01,BIO-EMP01317,HIGH,Biometric verification failed
+EMP01370,Anthony Yusuf,1980-09-21,EXCEPTION,2026-08-01,BIO-EMP01370,MEDIUM,Biometric verification exception requires review
+EMP01491,Samuel Abdullahi,1990-04-14,EXCEPTION,2026-08-01,BIO-EMP01491,MEDIUM,Biometric verification exception requires review
+EMP01504,Mary Ekhator,1968-11-03,FAILED,2026-08-01,BIO-EMP01504,HIGH,Biometric verification failed
+EMP01556,Aisha Mohammed,1984-03-10,EXCEPTION,2026-08-01,BIO-EMP01556,MEDIUM,Biometric verification exception requires review
+EMP01666,Peter Okafor,1980-04-07,EXCEPTION,2026-08-01,BIO-EMP01666,MEDIUM,Biometric verification exception requires review
+EMP01744,John Akinyemi,1980-12-29,FAILED,2026-08-01,BIO-EMP01744,HIGH,Biometric verification failed
+EMP01747,Anthony Igbinovia,1969-09-24,FAILED,2026-08-01,BIO-EMP01747,HIGH,Biometric verification failed
+EMP01863,Anthony Olawale,1965-01-12,FAILED,2026-08-01,BIO-EMP01863,HIGH,Biometric verification failed
+EMP01982,Musa Ibrahim,1969-09-08,FAILED,2026-08-01,BIO-EMP01982,HIGH,Biometric verification failed
+EMP01992,Abdulrahman Akinyemi,1993-06-19,FAILED,2026-08-01,BIO-EMP01992,HIGH,Biometric verification failed
+EMP02080,Mary Ogunleye,1972-08-26,FAILED,2026-08-01,BIO-EMP02080,HIGH,Biometric verification failed
+EMP02171,Peter Abdullahi,1987-12-02,FAILED,2026-08-01,BIO-EMP02171,HIGH,Biometric verification failed
+EMP02329,Anthony Abdullahi,1993-12-01,FAILED,2026-08-01,BIO-EMP02329,HIGH,Biometric verification failed
+EMP02336,Chinedu Ekhator,1967-10-12,FAILED,2026-08-01,BIO-EMP02336,HIGH,Biometric verification failed
+EMP02422,Victor Ojo,1990-08-20,FAILED,2026-08-01,BIO-EMP02422,HIGH,Biometric verification failed
+EMP02543,Elizabeth Ogunleye,1988-04-25,FAILED,2026-08-01,BIO-EMP02543,HIGH,Biometric verification failed
+EMP02642,Fatima Okafor,1971-05-17,FAILED,2026-08-01,BIO-EMP02642,HIGH,Biometric verification failed
+EMP02749,Sarah Mohammed,1979-08-04,FAILED,2026-08-01,BIO-EMP02749,HIGH,Biometric verification failed
+EMP02910,Emeka Eze,1978-11-27,FAILED,2026-08-01,BIO-EMP02910,HIGH,Biometric verification failed
+EMP03144,Musa Omoregie,1966-02-11,FAILED,2026-08-01,BIO-EMP03144,HIGH,Biometric verification failed
+EMP03396,Grace Ojo,1983-03-20,FAILED,2026-08-01,BIO-EMP03396,HIGH,Biometric verification failed
+EMP03633,Sarah Igbinovia,1973-11-18,FAILED,2026-08-01,BIO-EMP03633,HIGH,Biometric verification failed
+EMP03652,Mary Adeyemi,1996-07-01,FAILED,2026-08-01,BIO-EMP03652,HIGH,Biometric verification failed
+EMP03815,Joseph Akinyemi,1974-06-27,FAILED,2026-08-01,BIO-EMP03815,HIGH,Biometric verification failed
+EMP03898,Peter Igbinovia,1967-01-20,FAILED,2026-08-01,BIO-EMP03898,HIGH,Biometric verification failed
+EMP03955,Esther Johnson,1981-10-13,FAILED,2026-08-01,BIO-EMP03955,HIGH,Biometric verification failed
+EMP04006,Emeka Osagie,1975-03-04,FAILED,2026-08-01,BIO-EMP04006,HIGH,Biometric verification failed
+EMP04159,Mary Johnson,1967-01-29,FAILED,2026-08-01,BIO-EMP04159,HIGH,Biometric verification failed
+EMP04243,Yusuf Yusuf,1986-09-15,FAILED,2026-08-01,BIO-EMP04243,HIGH,Biometric verification failed
+EMP04291,Grace Ojo,1998-06-09,FAILED,2026-08-01,BIO-EMP04291,HIGH,Biometric verification failed
+EMP04790,Yusuf Yusuf,1970-08-25,EXCEPTION,2026-08-01,BIO-EMP04790,MEDIUM,Biometric verification exception requires review
